@@ -141,11 +141,27 @@ Want to help make MetaVacuum better? its actually pretty easy.
   If you have ideas, find a bug, or want to discuss improvements, feel free to open an Issue too.
 </p>
 
-<a href="https://github.com/maybescripted/metavacuum/issues" title="Open an issue" style="font-size:1.3em;">
-  <img src="https://img.shields.io/badge/Create%20an%20Issue-Click%20Here-red?style=for-the-badge&logo=github&logoColor=white" alt="Issue Badge"/>
-</a>
+<table width="100%" align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/maybescripted/metavacuum/issues" title="Open an issue">
+        <img src="https://img.shields.io/badge/%F0%9F%91%89%20Create%20an%20Issue%20-%20Click%20Here-red?style=for-the-badge&logo=github&logoColor=white" alt="Issue Badge" style="margin-bottom:10px;"/>
+      </a>
+      <br>
+      <a href="https://github.com/maybescripted/metavacuum/pulls" title="Submit a pull request">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Submit%20a%20Pull%20Request-blue?style=for-the-badge&logo=github" alt="Pull Request Badge" style="margin-bottom:10px;"/>
+      </a>
+      <br>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://media1.tenor.com/m/KsvZ1G5XL1UAAAAC/drake-computer.gif" width="265" alt="drake using computer" style="margin-bottom:10px;"/><br>
+      <sub>
+        <em>Open an issue, make a suggestion, etc
+      </sub>
+    </td>
+  </tr>
+</table>
 
-<img src="https://media1.tenor.com/m/KsvZ1G5XL1UAAAAC/drake-computer.gif" width="300">
 
 </div>
 
